@@ -1,5 +1,9 @@
 # Data and model sources
 
+Package: version 1.0.0, release date 2026-12-26.  
+DOI: https://doi.org/10.5281/zenodo.25646720  
+Repository: https://github.com/kynssk/sensorimotor-lora-wat
+
 Retrieval records below come from the study archive. Licence statements were rechecked on 2026-12-26 against the local licence files and the public distribution pages. Public access and redistribution permission are recorded separately. A processed file is not assumed to be redistributable merely because it is no longer the original download.
 
 ## Lancaster Sensorimotor Norms

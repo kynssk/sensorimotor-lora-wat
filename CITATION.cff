@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this package, cite the associated manuscript. The Zenodo DOI below is reserved and is not yet a public record. The GitHub repository URL is planned and is not yet public. Set the release date at publication."
+message: "If you use this package, cite the associated manuscript and the archived dataset."
 title: "Does Learning Sensorimotor-Related Information Alter Spatial–Emotion Mappings in a Large Language Model?"
 authors:
   - family-names: "Sasaki"
     given-names: "Kyoshiro"
     affiliation: "Faculty of Informatics, Kansai University, Japan"
 version: "1.0.0"
-date-released: "[RELEASE_DATE_PLACEHOLDER]"
+date-released: "2026-12-26"
 doi: "10.5281/zenodo.25646720"
 url: "https://github.com/kynssk/sensorimotor-lora-wat"
 repository-code: "https://github.com/kynssk/sensorimotor-lora-wat"
@@ -20,7 +20,7 @@ keywords:
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25646720"
-    description: "Reserved Zenodo DOI. The record is not yet public."
+    description: "Zenodo DOI for the complete reproducibility package."
   - type: url
     value: "https://doi.org/10.5281/zenodo.25646720"
-    description: "DOI URL for the reserved Zenodo record. Not yet public."
+    description: "DOI URL for the complete reproducibility package."

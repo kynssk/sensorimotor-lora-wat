@@ -28,9 +28,13 @@ Pre-publication adjustment of `public_final_candidate`. The earlier directories 
 Prepared from `public_release_candidate` without changing that candidate.
 
 - Version set to 1.0.0
-- Reserved Zenodo DOI recorded as 10.5281/zenodo.25646720
-- Planned GitHub repository recorded as https://github.com/kynssk/sensorimotor-lora-wat
-- DOI and repository are recorded as reserved or planned, not as already public
-- Public release date remains `[RELEASE_DATE_PLACEHOLDER]` until publication
+- Zenodo DOI recorded as 10.5281/zenodo.25646720
+- GitHub repository recorded as https://github.com/kynssk/sensorimotor-lora-wat
 - Licence scope, third-party exclusions, and the approved generation masking are unchanged
-- The GitHub tree is the code and documentation subset; the complete package is prepared separately for the reserved Zenodo DOI
+- The GitHub tree is the code and documentation subset; the complete package is archived on Zenodo
+
+## Version 1.0.0 release metadata
+
+- Release date set to 2026-12-26
+- Funding recorded: JSPS KAKENHI Grant Numbers JP26H01243 and JP26K22236
+- README, citation, licence notices, and reproducibility notes use the release DOI, repository URL, and date

@@ -1,8 +1,8 @@
 # Reproducibility
 
-This version 1.0.0 package separates four claims. They are not interchangeable.
+This version 1.0.0 package, released 2026-12-26, separates four claims. They are not interchangeable.
 
-The GitHub package contains the code and documentation. Saved-output analysis and figures require the complete package intended for the reserved Zenodo DOI 10.5281/zenodo.25646720. That record is not yet public.
+The GitHub package contains the code and documentation. Saved-output analysis and figures require the complete package archived at https://doi.org/10.5281/zenodo.25646720.
 
 ## 1. Saved-output analysis and figures
 
