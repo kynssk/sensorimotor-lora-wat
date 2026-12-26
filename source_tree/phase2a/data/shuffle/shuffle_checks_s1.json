@@ -1,0 +1,15 @@
+{
+  "seed": 20261213,
+  "block_size": 400,
+  "no_fixed_points": true,
+  "source_within_same_block": true,
+  "n_words_assigned_numerically_identical_vector_11d": 0,
+  "n_words_assigned_identical_vector_4d": 0,
+  "reduced_is_column_subset_of_full": true,
+  "profile_corr_true_vs_assigned_mean": 0.5317564750725557,
+  "profile_corr_random_pairing_mean_sd": [
+    0.5388033654092922,
+    0.004449934632632276
+  ],
+  "all_checkpoints_multiset_equal": true
+}

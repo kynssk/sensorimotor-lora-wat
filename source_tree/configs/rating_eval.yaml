@@ -1,0 +1,8 @@
+# Sensorimotor rating task: generation settings shared by baseline and fine-tuned runs.
+generation:
+  temperature: 0.0
+  top_p: 0.0      # 0 disables nucleus filtering in mlx_lm.sample_utils.make_sampler
+  top_k: 0
+  min_p: 0.0
+  max_tokens: 200  # a complete 11-line answer is ~70 tokens
+  seed: 20261130   # only matters when temperature > 0; item i uses seed + i

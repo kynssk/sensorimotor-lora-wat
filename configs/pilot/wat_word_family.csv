@@ -1,0 +1,37 @@
+word,target,relation,decision,reason
+JOY,JOY,target,exclude,WAT target word
+JOYFUL,JOY,derivative (-ful),exclude,transparent derivation of JOY
+JOYFULLY,JOY,derivative (-ful-ly),exclude,transparent derivation of JOY
+JOYFULNESS,JOY,derivative (-ful-ness),exclude,transparent derivation of JOY
+JOYLESS,JOY,derivative (-less),exclude,transparent derivation of JOY
+JOYLESSLY,JOY,derivative (-less-ly),exclude,transparent derivation of JOY
+JOYLESSNESS,JOY,derivative (-less-ness),exclude,transparent derivation of JOY
+JOYOUS,JOY,derivative (-ous),exclude,transparent derivation of JOY
+JOYOUSLY,JOY,derivative (-ous-ly),exclude,transparent derivation of JOY
+JOYOUSNESS,JOY,derivative (-ous-ness),exclude,transparent derivation of JOY
+OVERJOYED,JOY,derivative (over- -ed),exclude,transparent derivation of JOY
+ENJOY,JOY,derivative (en-),exclude,derivation of JOY with prefix en-
+ENJOYABLE,JOY,derivative (en- -able),exclude,derivation of ENJOY
+ENJOYABLENESS,JOY,derivative (en- -able-ness),exclude,derivation of ENJOY
+ENJOYABLY,JOY,derivative (en- -ably),exclude,derivation of ENJOY
+ENJOYER,JOY,derivative (en- -er),exclude,derivation of ENJOY
+ENJOYING,JOY,inflection of ENJOY (-ing),exclude,derivation/inflection of ENJOY
+ENJOYMENT,JOY,derivative (en- -ment),exclude,derivation of ENJOY
+JOYRIDE,JOY,compound,keep,compound with lexicalized meaning; not a derivation or inflection
+JOYSTICK,JOY,compound,keep,compound with unrelated meaning; not a derivation or inflection
+KILLJOY,JOY,compound,keep,compound referring to a person; not a derivation or inflection
+SURPRISE,SURPRISE,target,exclude,WAT target word
+SURPRISED,SURPRISE,inflection/derivative (-ed),exclude,inflection of SURPRISE
+SURPRISING,SURPRISE,inflection/derivative (-ing),exclude,inflection of SURPRISE
+SURPRISINGLY,SURPRISE,derivative (-ing-ly),exclude,derivation of SURPRISE
+UNSURPRISED,SURPRISE,derivative (un- -ed),exclude,derivation of SURPRISE
+UNSURPRISING,SURPRISE,derivative (un- -ing),exclude,derivation of SURPRISE
+SADNESS,SADNESS,target,exclude,WAT target word
+SAD,SADNESS,base of SADNESS (SAD + -ness),exclude,SADNESS is derived from SAD; same morphological family
+SADLY,SADNESS,derivative of SAD (-ly),exclude,same morphological family
+SADDEN,SADNESS,derivative of SAD (-en),exclude,same morphological family
+SADDENING,SADNESS,derivative of SAD (-en-ing),exclude,same morphological family
+SADDLE,SADNESS,orthographic overlap,keep,unrelated word (substring match only)
+SADISM,SADNESS,orthographic overlap,keep,unrelated word (from the name de Sade)
+SADIST,SADNESS,orthographic overlap,keep,unrelated word (from the name de Sade)
+SADISTIC,SADNESS,orthographic overlap,keep,unrelated word (from the name de Sade)

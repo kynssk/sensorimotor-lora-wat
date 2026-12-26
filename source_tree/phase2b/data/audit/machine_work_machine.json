@@ -1,0 +1,70 @@
+{
+  "created_at_utc": "2026-12-18T01:25:59+00:00",
+  "hostname": "[HOSTNAME]",
+  "python": "3.12.10",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "chip": "Apple M4 Pro",
+  "memory_gb": 64.0,
+  "disk_free_gb": 885.5,
+  "repo": {
+    "path": "[LOCAL_PATH]",
+    "inside_dropbox": false,
+    "inside_icloud": false
+  },
+  "home": {
+    "path": "[LOCAL_PATH]",
+    "inside_dropbox": false,
+    "inside_icloud": false
+  },
+  "local_work_root": {
+    "path": "[LOCAL_PATH]",
+    "inside_dropbox": false,
+    "inside_icloud": false
+  },
+  "packages": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.22.2",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "safetensors": "0.8.0"
+  },
+  "metal_available": true,
+  "device_info": {
+    "device_name": "Apple M4 Pro",
+    "max_recommended_working_set_size": 55662788608,
+    "memory_size": 68719476736,
+    "architecture": "applegpu_g16s",
+    "max_buffer_length": 41747087360,
+    "resource_limit": 499000
+  },
+  "model": {
+    "repo_id": "mlx-community/gemma-3-4b-it-4bit",
+    "revision": "93724907d4ed1745d2fe50baadf3b0b01a65abf2",
+    "snapshot": "[LOCAL_PATH]",
+    "matches_phase2a_pin": true
+  },
+  "dataless_scan": {
+    "files_scanned": 99,
+    "dataless_count": 0,
+    "examples": []
+  },
+  "role_checks": {
+    "home": {
+      "problems": [
+        "memory 64.0 GB, home expects 48 GB"
+      ],
+      "passed": false,
+      "checked_at_utc": "2026-12-15T04:09:58+00:00"
+    },
+    "work": {
+      "problems": [],
+      "passed": true,
+      "checked_at_utc": "2026-12-18T01:25:59+00:00"
+    }
+  },
+  "role_requested": "work",
+  "role_problems": []
+}

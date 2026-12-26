@@ -1,0 +1,77 @@
+{
+  "finished_at_utc": "2026-12-18T14:10:11+00:00",
+  "total_seconds_this_session": 4670.394072666997,
+  "train_step_seconds": 3957.1705962561537,
+  "wall_seconds_since_start_incl_interruptions": 4669.0,
+  "val_seconds_total": 710.2701257506851,
+  "mean_iterations_per_second": 0.3790702465687649,
+  "mean_tokens_per_second": 54.58611550590216,
+  "peak_memory_gb": 8.200584386,
+  "val_losses": {
+    "0": 4.987628936767578,
+    "100": 0.5663934946060181,
+    "200": 0.5507990121841431,
+    "300": 0.5432053208351135,
+    "400": 0.5439269542694092,
+    "500": 0.5378293991088867,
+    "750": 0.5277791619300842,
+    "1000": 0.5327913761138916,
+    "1250": 0.5260555148124695,
+    "1500": 0.5403522849082947
+  },
+  "final_train_loss": 0.4980863094329834,
+  "all_losses_finite": true,
+  "resumed": [],
+  "checkpoints": {
+    "100": {
+      "file": "0000100_adapters.safetensors",
+      "sha256": "2258ef5947381266e2eb94b8f022bc4b53aceaf83fc20a8c5f298d29dac05fb3",
+      "bytes": 28076958
+    },
+    "200": {
+      "file": "0000200_adapters.safetensors",
+      "sha256": "f31d986bcb8558324ea6a168b2f206cb20b99bbc67c511c273d3e05a4ee6492c",
+      "bytes": 28076958
+    },
+    "300": {
+      "file": "0000300_adapters.safetensors",
+      "sha256": "3180ae69ff46132ae12c885a7a5c04d1f9d4b3968ea5a509d1a8e160f89a6b8a",
+      "bytes": 28076958
+    },
+    "400": {
+      "file": "0000400_adapters.safetensors",
+      "sha256": "e88d94de2e3d78d00e7aa8e5dacf281631ea3815a7ef82775110182f96df5d1a",
+      "bytes": 28076958
+    },
+    "500": {
+      "file": "0000500_adapters.safetensors",
+      "sha256": "c225ecfe8045e05c24398fb2b1fb4113f0553a6c756f716dccacf2abea37350a",
+      "bytes": 28076958
+    },
+    "1000": {
+      "file": "0001000_adapters.safetensors",
+      "sha256": "17500cefa4ea426e936494d72b1f4db27533ceabf4bcb621b46ebe237149e58b",
+      "bytes": 28076958
+    },
+    "1500": {
+      "file": "0001500_adapters.safetensors",
+      "sha256": "0d302e678b2b7061e2f6e4d89d67504bc52ef2ad99c51e315985a6fdac05b1bd",
+      "bytes": 28076958
+    }
+  },
+  "batch_audit": {
+    "iterations_logged": 1500,
+    "iterations_expected": 1500,
+    "iterations_contiguous": true,
+    "batch_words_match_schedule": true,
+    "uses_per_example_min_max": [
+      3,
+      3
+    ],
+    "expected_uses_per_example": 3.0,
+    "examples_never_used": 0,
+    "max_padded_width": 257,
+    "any_truncation": false,
+    "loss_targets_total": 216000
+  }
+}

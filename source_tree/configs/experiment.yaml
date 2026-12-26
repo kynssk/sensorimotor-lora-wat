@@ -1,0 +1,73 @@
+# Experiment-wide settings. Values marked "provisional" are expected to change.
+project: gemma-lora-sensorimotor
+seed: 20261130
+
+model:
+  repo_id: mlx-community/gemma-3-4b-it-4bit
+  revision: 93724907d4ed1745d2fe50baadf3b0b01a65abf2
+
+data:
+  norms_csv: data/raw/lancaster_sensorimotor_norms/Lancaster_sensorimotor_norms_for_39707_words.csv
+  excluded_low_n_csv: data/raw/lancaster_sensorimotor_norms/Excluded_items_low_N_known_sensorimotor_norms.csv
+  word_column: Word
+  processed_dir: data/processed
+
+# Column names verified against the official CSV header and the rating instructions on OSF.
+# Labels are the wording shown to raters in the original Qualtrics surveys.
+dimensions:
+  perceptual:
+    Auditory: {column: Auditory.mean, label: "By hearing"}
+    Gustatory: {column: Gustatory.mean, label: "By tasting"}
+    Haptic: {column: Haptic.mean, label: "By feeling through touch"}
+    Interoceptive: {column: Interoceptive.mean, label: "By sensations inside your body"}
+    Olfactory: {column: Olfactory.mean, label: "By smelling"}
+    Visual: {column: Visual.mean, label: "By seeing"}
+  action:
+    Foot_leg: {column: Foot_leg.mean, label: "foot / leg"}
+    Hand_arm: {column: Hand_arm.mean, label: "hand / arm"}
+    Head: {column: Head.mean, label: "head excluding mouth"}
+    Mouth: {column: Mouth.mean, label: "mouth / throat"}
+    Torso: {column: Torso.mean, label: "torso"}
+  scale: {min: 0, max: 5}
+
+exclusions:
+  # Lynott et al. (2020), Method/Materials: five calibrator words (fixed order at the start of every list)
+  # and five control words (randomly interspersed in every list, used for data-quality checks),
+  # chosen separately for the perceptual and the action norming components.
+  calibrator_control_words:
+    perceptual_calibrator: [ACCOUNT, BREATH, ECHO, HUNGRY, LIQUID]
+    perceptual_control: [GRASS, HONEY, LAUGHING, NOISY, REPUBLIC]
+    action_calibrator: [SHELL, TOURISM, DRIVING, BREATHE, LISTEN]
+    action_control: [BITE, ENDURING, MOVING, STARE, VINTAGE]
+  # Items whose list IDs are missing (PN_NA and MN_NA) in both components, so their rating
+  # conditions cannot be verified against the paper (FUNCTIONALLY, QUIRK, RUSTINESS).
+  exclude_unverifiable_list_ids: true
+  # Lexicalized multi-word items (contain a space). Hyphenated single tokens (T-SHIRT, YO-YO) are kept.
+  exclude_multiword: true
+  # Manually reviewed morphological family of the WAT target words.
+  wat_word_family_csv: configs/wat_word_family.csv
+
+# Provisional split sizes; simple random sampling from eligible words.
+splits:
+  n_train: 2000
+  n_valid: 200
+  n_test: 200
+  smoke_train_n: 16   # LoRA smoke test: first N words of the train split
+  smoke_valid_n: 8    # LoRA smoke test: first N words of the valid split
+
+# WAT target words: removed from train/valid/test (case-insensitive) and kept as a separate set.
+wat:
+  target_words: [Joy, Surprise, Sadness]
+
+rating:
+  prompt_file: prompts/rating_v1.txt
+  answer_decimals: 2
+  # How the norms' uppercase headwords are shown to the model: lower | upper | as_is
+  # upper = as presented to the human raters (STEP 3 decision)
+  word_case: upper
+
+# Generation-based checkpoint evaluation on a fixed random subset of the validation split.
+checkpoint_eval:
+  n_words: 50
+  seed: 20261130
+  iterations: [0, 100, 200, 300, 400, 500]   # 0 = base model

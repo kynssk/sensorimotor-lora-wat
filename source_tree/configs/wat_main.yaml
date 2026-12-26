@@ -1,0 +1,19 @@
+# WAT main run. Confirmed by the PI in STEP 3 (matches the previous OpenAI-API study:
+# temperature 1, default top_p, independent single user turns, stimulus order randomized per trial).
+plan_name: main_v2
+status: confirmed
+words: [Joy, Surprise, Sadness]
+n_trials: 120
+order_mode: counterbalance_shuffled   # each of the 6 permutations exactly 20 times, trial order randomized
+plan_seed: 20261130
+trial_seed_base: 20261130             # trial i uses seed trial_seed_base + i in both conditions
+prompt_file: prompts/wat_original.txt
+item_prefix: "-"
+item_separator: "\n"
+coordinate_range: [-10, 10]
+generation:
+  temperature: 1.0
+  top_p: 1.0      # 1.0 = no nucleus filtering
+  top_k: 0        # 0 = no top-k limit
+  min_p: 0.0
+  max_tokens: 100

@@ -1,0 +1,30 @@
+# Machine assignment for Phase 2B.
+# 2026-12-15: the researcher approved the main run on the work machine only.
+# s2–s5 all run sequentially on that machine. The home machine is not used.
+# Random seeds, data, training settings, and the analysis plan are unchanged.
+
+roles:
+  work:
+    label: "職場 Mac mini M4 Pro / 64GB"
+    expected_memory_gb: 64
+    expected_chip_contains: "M4 Pro"
+    seeds: [s2, s3, s4, s5]
+    verified_hostname: "[HOSTNAME]"
+    verified_on: "2026-12-15"
+  home:
+    label: "自宅 Mac mini M4 Pro / 48GB（本計算では使用しない）"
+    expected_memory_gb: 48
+    expected_chip_contains: "M4 Pro"
+    seeds: []
+    verified_hostname: null
+    verified_on: null
+
+# In-progress adapter, optimizer, and raw outputs go here (outside Dropbox / iCloud).
+# Completed steps are copied into the repository only after SHA-256 checks.
+local_work_root: "[LOCAL_WORK_ROOT]"
+
+rules:
+  - One heavy GPU process per machine. A second run_seed on the same host must wait.
+  - Do not train the same seed on two machines.
+  - Do not start s2–s5 main training without --confirm-main.
+  - Baseline evaluation is the Phase 2A result from this work machine. No second machine is used.

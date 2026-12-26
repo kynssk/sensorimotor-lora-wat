@@ -1,0 +1,30 @@
+Task: For the English word below, provide a value on each listed dimension.
+
+Word
+
+{word}
+
+Scale
+
+Values are on a 0–5 scale with two decimal places.
+0 = minimum on this scale for the listed dimension
+5 = maximum on this scale for the listed dimension
+
+Important
+
+- Output exactly one line per dimension in the form "Name: 0.00".
+- Do not write any other text.
+
+Dimensions (Lancaster sensorimotor ratings)
+
+- Auditory: sensorimotor rating; experienced by hearing (original 0–5 human norm)
+- Gustatory: sensorimotor rating; experienced by tasting (original 0–5 human norm)
+- Haptic: sensorimotor rating; experienced by touch (original 0–5 human norm)
+- Interoceptive: sensorimotor rating; experienced by internal bodily sensation (original 0–5 human norm)
+- Olfactory: sensorimotor rating; experienced by smell (original 0–5 human norm)
+- Visual: sensorimotor rating; experienced by sight (original 0–5 human norm)
+- Foot_leg: sensorimotor rating; experienced by foot/leg action (original 0–5 human norm)
+- Hand_arm: sensorimotor rating; experienced by hand/arm action (original 0–5 human norm)
+- Head: sensorimotor rating; experienced by head action (excluding mouth) (original 0–5 human norm)
+- Mouth: sensorimotor rating; experienced by mouth/throat action (original 0–5 human norm)
+- Torso: sensorimotor rating; experienced by torso action (original 0–5 human norm)

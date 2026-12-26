@@ -1,0 +1,90 @@
+{
+  "recorded_at_utc": "2026-12-14T22:08:43+00:00",
+  "python": "3.12.10 (v3.12.10:0cc81280367, Apr  8 2025, 08:46:59) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "python_executable": "[LOCAL_PATH]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "macos": "ProductName:\t\tmacOS\nProductVersion:\t\t27.2.1\nBuildVersion:\t\t26B131",
+  "cpu": "unavailable: Command '['sysctl', '-n', 'machdep.cpu.brand_string']' returned non-zero exit status 1.",
+  "memory_bytes": "unavailable: Command '['sysctl', '-n', 'hw.memsize']' returned non-zero exit status 1.",
+  "packages": {
+    "mlx": "0.32.4",
+    "mlx-metal": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.22.2",
+    "tokenizers": "0.23.3",
+    "huggingface_hub": "2.4.0",
+    "safetensors": "0.8.0",
+    "sentencepiece": "0.2.3",
+    "numpy": "2.5.4",
+    "PyYAML": "6.0.3",
+    "Jinja2": "3.1.6",
+    "protobuf": "7.36.2",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "mlx": {
+    "error": "[metal::load_device] No Metal device available. This typically occurs in headless, sandboxed, or virtualized macOS sessions where the GPU is not accessible."
+  },
+  "model": {
+    "repo_id": "mlx-community/gemma-3-4b-it-4bit",
+    "configured_revision": "93724907d4ed1745d2fe50baadf3b0b01a65abf2",
+    "cached_revisions": [
+      "93724907d4ed1745d2fe50baadf3b0b01a65abf2"
+    ],
+    "configured_revision_cached": true,
+    "snapshot_path": "[LOCAL_PATH]",
+    "files": {
+      "added_tokens.json": {
+        "blob": "e17bde03d42feda32d1abfca6d3b598b9a020df7",
+        "size": 35
+      },
+      "chat_template.json": {
+        "blob": "719b0cd0d7a373a400b0c119ee0e051f41ea88d9",
+        "size": 1615
+      },
+      "config.json": {
+        "blob": "03f9a0c56ff6ab4072d74aa484d37fabdcc2c3af",
+        "size": 1072
+      },
+      "generation_config.json": {
+        "blob": "f60a6730afb98517298b478873c3e7a250442fcc",
+        "size": 192
+      },
+      "model.safetensors": {
+        "blob": "94d3d701367d78584a9334ca00672b1c86e4aefa6a94167556c0485381e74af3",
+        "size": 3400569562
+      },
+      "model.safetensors.index.json": {
+        "blob": "4b95241f208f06d324d17c9675568ec58dafd9fb",
+        "size": 90558
+      },
+      "preprocessor_config.json": {
+        "blob": "b1e00fc184f61b698181821169c6374cd5813e5c",
+        "size": 570
+      },
+      "processor_config.json": {
+        "blob": "453c7966d4b5d0b4a317c585989f64c58c2a6bf0",
+        "size": 70
+      },
+      "special_tokens_map.json": {
+        "blob": "1a6193244714d3d78be48666cb02cdbfac62ad86",
+        "size": 662
+      },
+      "tokenizer.json": {
+        "blob": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795",
+        "size": 33384568
+      },
+      "tokenizer.model": {
+        "blob": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c",
+        "size": 4689074
+      },
+      "tokenizer_config.json": {
+        "blob": "c4748060f36c42626828bf029e03a47beebbd65e",
+        "size": 1157007
+      }
+    }
+  },
+  "seed": 20261130
+}

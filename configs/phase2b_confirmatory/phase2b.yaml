@@ -1,0 +1,133 @@
+# Phase 2B frozen config. Phase 2A settings are copied, not redesigned.
+# phase2a/configs/phase2a.yaml is left unchanged. s1 values below are the historical
+# Phase 2A seeds and must not be used to start a new s1 run.
+# s2–s5 follow the derivation in `phase2b` below. Do not edit seeds after training starts.
+
+phase: phase2b
+experiment_config: configs/experiment.yaml      # model repo_id + pinned revision (shared with the pilot)
+
+# ---------------------------------------------------------------- data
+data:
+  pool_csv: phase1b2/processed/common_complete_words.csv          # 18,531 common complete words
+  phase1b2_splits_dir: phase1b2/processed/splits                  # split seed 20261211 (Train kept as is)
+  scaling_params_reference: phase1b2/processed/scaling_params_train.json
+  n_train: 2000
+  n_valid: 200
+  n_test: 200
+  block_size: 400            # words per exposure block (= 100 iterations at batch size 4)
+  word_case: upper           # as presented to the human raters and in the pilot
+  answer_decimals: 2
+  recall_words_per_block: 40 # Train-word recall probe: 40 words x 5 blocks = 200
+
+# ---------------------------------------------------------------- random number streams
+# Data split / replacement and the WAT plan are shared by all training seeds.
+# Per training seed: presentation order, LoRA initialisation and shuffle derangement.
+seeds:
+  split: 20261211                 # Phase 1B.2 split (unchanged)
+  valid_test_replacement: 20261215 # draws replacements for leaked Valid/Test words from the clean pool
+  recall_probe_sample: 20261216   # which Train words are used for the recall probe
+  if_task_items: 20261217         # generation of the instruction-following items
+  rating_inference: 20261130      # greedy decoding (temperature 0); seed only matters if temperature > 0
+  wat_plan: 20261130              # existing plan data/processed/wat_plans/main_v2.csv (trial i -> seed 20261130 + i)
+  if_inference_base: 20261300     # instruction-following item i -> seed 20261300 + i
+
+training_seeds:
+  s1:                             # historical Phase 2A values; not re-derived
+    presentation_order: 20261214
+    lora_init: 20261214
+    shuffle_derangement: 20261213
+  s2:
+    presentation_order: 20263221
+    lora_init: 20263222
+    shuffle_derangement: 20263223
+  s3:
+    presentation_order: 20264221
+    lora_init: 20264222
+    shuffle_derangement: 20264223
+  s4:
+    presentation_order: 20265221
+    lora_init: 20265222
+    shuffle_derangement: 20265223
+  s5:
+    presentation_order: 20266221
+    lora_init: 20266222
+    shuffle_derangement: 20266223
+
+# ---------------------------------------------------------------- conditions
+conditions:
+  sm_full:
+    prompt: phase2a/prompts/train/sensorimotor_full_v2.txt
+    targets: sm11
+    dims: [Auditory, Gustatory, Haptic, Interoceptive, Olfactory, Visual, Foot_leg, Hand_arm, Head, Mouth, Torso]
+  shuffled_full:
+    prompt: phase2a/prompts/train/sensorimotor_full_v2.txt
+    targets: sm11_shuffled
+    dims: [Auditory, Gustatory, Haptic, Interoceptive, Olfactory, Visual, Foot_leg, Hand_arm, Head, Mouth, Torso]
+  sm_reduced:
+    prompt: phase2a/prompts/train/sensorimotor_reduced_v2.txt
+    targets: sm4
+    dims: [Gustatory, Visual, Head, Torso]
+  shuffled_reduced:
+    prompt: phase2a/prompts/train/sensorimotor_reduced_v2.txt
+    targets: sm4_shuffled
+    dims: [Gustatory, Visual, Head, Torso]
+  control_a:
+    prompt: phase2a/prompts/train/control_a_v2.txt
+    targets: control_a
+    dims: [AoA, Prevalence, LDT_RT, LDT_ACC]
+    columns: [aoa_kuperman, prevalence_brys, ldt_rt_elp, ldt_acc_elp]
+  control_b:
+    prompt: phase2a/prompts/train/control_b_v2.txt
+    targets: control_b
+    dims: [Zipf, NLett, PhonN, NMorph]
+    columns: [zipf_subtlex, nlett, phon_n, nmorph]
+
+# ---------------------------------------------------------------- LoRA (same numerical settings as Phase 2A)
+lora:
+  fine_tune_type: lora
+  num_layers: 16
+  lora_parameters: {rank: 8, dropout: 0.0, scale: 20.0}
+  learning_rate: 1.0e-5
+  lr_schedule: null          # constant
+  optimizer: adam            # mlx.optimizers.Adam defaults (betas 0.9/0.999, eps 1e-8, no weight decay)
+  batch_size: 4
+  grad_accumulation_steps: 1
+  max_seq_length: 512
+  mask_prompt: true
+  grad_checkpoint: false
+  iters: 1500                # 3 epochs
+  checkpoints: [100, 200, 300, 400, 500, 1000, 1500]
+  val_loss_at: [0, 100, 200, 300, 400, 500, 750, 1000, 1250, 1500]
+  steps_per_report: 10
+  resume_state_every: 50     # adapter + optimizer state for resuming after an interruption
+
+# ---------------------------------------------------------------- evaluation (lean plan, same as Phase 2A)
+evaluation:
+  rating_generation: {temperature: 0.0, top_p: 0.0, top_k: 0, min_p: 0.0, max_tokens: 200}
+  valid_iterations: [0, 100, 200, 300, 400, 500, 1000, 1500]
+  test_iterations: [0, 200, 500, 1000, 1500]
+  wat_iterations: [0, 200, 500, 1000, 1500]
+  if_iterations: [0, 200, 500, 1000, 1500]
+  recall_iterations: [0, 200, 500, 1000, 1500]
+  common_sm_prompt: phase2a/prompts/train/sensorimotor_full_v2.txt
+  wat_config: configs/wat_main.yaml
+  wat_plan_file: data/processed/wat_plans/main_v2.csv
+  wat_primary_criterion: relaxed
+  if_generation: {temperature: 1.0, top_p: 1.0, top_k: 0, min_p: 0.0, max_tokens: 100}
+
+# ---------------------------------------------------------------- Phase 2B only (ignored by Phase 2A train.py / evaluate.py)
+phase2b:
+  master: 20261220
+  derivation: "value = master + 1000 * k + stream, for k=2..5 and stream=1 presentation_order, 2 lora_init, 3 shuffle_derangement. s1 is historical and is not produced by this rule."
+  old_prompt: prompts/rating_v1.txt
+  old_prompt_iterations: [200, 1500]
+  old_prompt_items: test
+  old_prompt_task: rating__sm11_old__test
+  primary_metric: JoySad_y
+  primary_iteration: 1500
+  primary_criterion: relaxed
+  primary_dataset: all_valid
+  confirmatory_seeds: [s2, s3, s4, s5]
+  all_seeds: [s1, s2, s3, s4, s5]
+  smoke_dir: phase2b/smoke
+  local_work_root: "[LOCAL_WORK_ROOT]"

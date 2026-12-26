@@ -1,0 +1,93 @@
+{
+  "started_at_utc": "2026-12-16T00:36:46+00:00",
+  "run_config": {
+    "condition": "shuffled_full",
+    "seed_id": "s2",
+    "seeds": {
+      "presentation_order": 20263221,
+      "lora_init": 20263222,
+      "shuffle_derangement": 20263223
+    },
+    "lora": {
+      "fine_tune_type": "lora",
+      "num_layers": 16,
+      "lora_parameters": {
+        "rank": 8,
+        "dropout": 0.0,
+        "scale": 20.0
+      },
+      "learning_rate": 1e-05,
+      "lr_schedule": null,
+      "optimizer": "adam",
+      "batch_size": 4,
+      "grad_accumulation_steps": 1,
+      "max_seq_length": 512,
+      "mask_prompt": true,
+      "grad_checkpoint": false,
+      "iters": 1500,
+      "checkpoints": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        1000,
+        1500
+      ],
+      "val_loss_at": [
+        0,
+        100,
+        200,
+        300,
+        400,
+        500,
+        750,
+        1000,
+        1250,
+        1500
+      ],
+      "steps_per_report": 10,
+      "resume_state_every": 50
+    },
+    "iters": 1500,
+    "checkpoints": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      1000,
+      1500
+    ],
+    "val_loss_at": [
+      0,
+      100,
+      200,
+      300,
+      400,
+      500,
+      750,
+      1000,
+      1250,
+      1500
+    ],
+    "valid_limit": null,
+    "model": {
+      "repo_id": "mlx-community/gemma-3-4b-it-4bit",
+      "revision": "93724907d4ed1745d2fe50baadf3b0b01a65abf2"
+    },
+    "model_path": "[LOCAL_PATH]",
+    "data_sha256": {
+      "train.jsonl": "8f3493f597f9db51debb4f3d0ec2acbf67982ded519b93ea67557909d7c563a1",
+      "valid.jsonl": "4003154ccf297443caced8039411e90b7a2aea0cc95062cab4867315dee5a60c"
+    },
+    "prompt_file": "phase2a/prompts/train/sensorimotor_full_v2.txt"
+  },
+  "n_trainable_parameters": 7012352,
+  "lora_init_sha256": "c288ff7a1b8de3dfc8d9a40aad324fcb55424b37413d60e44f8a028fb2be51b2",
+  "git": {
+    "commit": null,
+    "dirty": null
+  },
+  "mlx_lm_reference": "mlx_lm 0.32.2 tuner.trainer.train step/loss; custom fixed-order batches"
+}

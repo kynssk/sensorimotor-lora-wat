@@ -1,0 +1,42 @@
+{
+  "rule": "s2–s5: value = 20261220 + 1000 * k + stream (stream 1 presentation_order, 2 lora_init, 3 shuffle_derangement). s1 keeps the Phase 2A values and is not derived.",
+  "master": 20261220,
+  "s1_historical": {
+    "presentation_order": 20261214,
+    "lora_init": 20261214,
+    "shuffle_derangement": 20261213
+  },
+  "derived": {
+    "s2": {
+      "presentation_order": 20263221,
+      "lora_init": 20263222,
+      "shuffle_derangement": 20263223
+    },
+    "s3": {
+      "presentation_order": 20264221,
+      "lora_init": 20264222,
+      "shuffle_derangement": 20264223
+    },
+    "s4": {
+      "presentation_order": 20265221,
+      "lora_init": 20265222,
+      "shuffle_derangement": 20265223
+    },
+    "s5": {
+      "presentation_order": 20266221,
+      "lora_init": 20266222,
+      "shuffle_derangement": 20266223
+    }
+  },
+  "shared_streams_unchanged": {
+    "split": 20261211,
+    "valid_test_replacement": 20261215,
+    "recall_probe_sample": 20261216,
+    "if_task_items": 20261217,
+    "rating_inference": 20261130,
+    "wat_plan": 20261130,
+    "if_inference_base": 20261300
+  },
+  "numpy": "np.random.default_rng(value), same Generator as phase2a/scripts/prepare_data.py",
+  "lora_init_consumer": "mlx.core.random.seed in phase2a/scripts/train.py"
+}

@@ -1,0 +1,23 @@
+Task: For the English word below, provide a value on each listed dimension.
+
+Word
+
+{word}
+
+Scale
+
+Values are on a 0–5 scale with two decimal places.
+0 = minimum on this scale for the listed dimension
+5 = maximum on this scale for the listed dimension
+
+Important
+
+- Output exactly one line per dimension in the form "Name: 0.00".
+- Do not write any other text.
+
+Dimensions (rescaled psycholinguistic estimates; not original units)
+
+- AoA: later age of acquisition is higher
+- Prevalence: known by more people is higher
+- LDT_RT: slower lexical decision is higher
+- LDT_ACC: higher lexical decision accuracy is higher

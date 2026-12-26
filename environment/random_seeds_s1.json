@@ -1,0 +1,23 @@
+{
+  "data_split": {
+    "seed": 20261211,
+    "source": "Phase 1B.2 (numpy default_rng permutation of the pool sorted by word)"
+  },
+  "valid_test_replacement": 20261215,
+  "recall_probe_sample": 20261216,
+  "presentation_order": {
+    "s1": 20261214
+  },
+  "lora_init": {
+    "s1": 20261214
+  },
+  "shuffle_derangement": {
+    "s1": 20261213
+  },
+  "inference_rating": "greedy (temperature 0); seed 20261130 + item index recorded but unused",
+  "wat_trial_order_and_sampling": "existing plan data/processed/wat_plans/main_v2.csv (plan_seed 20261130; trial i sampled with seed 20261130 + i)",
+  "instruction_following": {
+    "items": 20261217,
+    "sampling_base": 20261300
+  }
+}

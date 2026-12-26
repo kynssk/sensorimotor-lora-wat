@@ -1,0 +1,99 @@
+{
+  "started_at_utc": "2026-12-16T13:22:42+00:00",
+  "run_config": {
+    "condition": "control_b",
+    "seed_id": "s3",
+    "seeds": {
+      "presentation_order": 20264221,
+      "lora_init": 20264222,
+      "shuffle_derangement": 20264223
+    },
+    "lora": {
+      "fine_tune_type": "lora",
+      "num_layers": 16,
+      "lora_parameters": {
+        "rank": 8,
+        "dropout": 0.0,
+        "scale": 20.0
+      },
+      "learning_rate": 1e-05,
+      "lr_schedule": null,
+      "optimizer": "adam",
+      "batch_size": 4,
+      "grad_accumulation_steps": 1,
+      "max_seq_length": 512,
+      "mask_prompt": true,
+      "grad_checkpoint": false,
+      "iters": 1500,
+      "checkpoints": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        1000,
+        1500
+      ],
+      "val_loss_at": [
+        0,
+        100,
+        200,
+        300,
+        400,
+        500,
+        750,
+        1000,
+        1250,
+        1500
+      ],
+      "steps_per_report": 10,
+      "resume_state_every": 50
+    },
+    "iters": 1500,
+    "checkpoints": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      1000,
+      1500
+    ],
+    "val_loss_at": [
+      0,
+      100,
+      200,
+      300,
+      400,
+      500,
+      750,
+      1000,
+      1250,
+      1500
+    ],
+    "valid_limit": null,
+    "model": {
+      "repo_id": "mlx-community/gemma-3-4b-it-4bit",
+      "revision": "93724907d4ed1745d2fe50baadf3b0b01a65abf2"
+    },
+    "model_path": "[LOCAL_PATH]",
+    "data_sha256": {
+      "train.jsonl": "f1d95f8ea3bfb0ded20757af95aaa8283ebcce994e263e47e00d5413b73e0558",
+      "valid.jsonl": "8825e646e2bfe2e48e767324c581ddc37c2390267cd6c9ce99ad697a12386bd8"
+    },
+    "prompt_file": "phase2a/prompts/train/control_b_v2.txt"
+  },
+  "n_trainable_parameters": 7012352,
+  "lora_init_sha256": "0f660d5062f07aadcca053ad21494099be4361f2c3ff5286958d654c7195a616",
+  "git": {
+    "commit": null,
+    "dirty": null
+  },
+  "mlx_lm_reference": "mlx_lm 0.32.2 tuner.trainer.train step/loss; custom fixed-order batches",
+  "resumed": [
+    {
+      "from_iteration": 650,
+      "utc": "2026-12-18T01:26:04+00:00"
+    }
+  ]
+}

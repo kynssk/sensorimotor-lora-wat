@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this package, cite the associated manuscript. The Zenodo DOI below is reserved and is not yet a public record. The GitHub repository URL is planned and is not yet public. Set the release date at publication."
+title: "Does Learning Sensorimotor-Related Information Alter Spatial–Emotion Mappings in a Large Language Model?"
+authors:
+  - family-names: "Sasaki"
+    given-names: "Kyoshiro"
+    affiliation: "Faculty of Informatics, Kansai University, Japan"
+version: "1.0.0"
+date-released: "[RELEASE_DATE_PLACEHOLDER]"
+doi: "10.5281/zenodo.25646720"
+url: "https://github.com/kynssk/sensorimotor-lora-wat"
+repository-code: "https://github.com/kynssk/sensorimotor-lora-wat"
+license: "LicenseRef-Mixed-See-LICENSE-MAP"
+abstract: "Reproducibility package for a study of LoRA fine-tuning of Gemma 3 on sensorimotor and control word ratings, with evaluation on held-out ratings, a word arrangement task, and an instruction-following control task."
+keywords:
+  - LoRA
+  - sensorimotor norms
+  - word arrangement task
+  - Gemma
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25646720"
+    description: "Reserved Zenodo DOI. The record is not yet public."
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.25646720"
+    description: "DOI URL for the reserved Zenodo record. Not yet public."

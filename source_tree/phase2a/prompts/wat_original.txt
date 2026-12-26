@@ -1,0 +1,12 @@
+I would like you to place the following words on an xy coordinate plane.
+
+#Words
+{words_block}
+
+#Constraints
+-The x-axis represents left to right (-10 = left, 10 = right), and the y-axis represents up and down (-10 = down, 10 = up).
+-The center is (0, 0).
+-Please place the words at any position within this coordinate space.
+-Intuitive judgment is fine.
+-The output should be in the format "Word: (x coordinate, y coordinate)".
+-Please do not output anything else.

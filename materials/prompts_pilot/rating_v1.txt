@@ -1,0 +1,31 @@
+Please rate the extent to which the concept represented by the following word is experienced through each of the sensory and motor dimensions listed below.
+
+Word
+
+{word}
+
+Rating scale
+
+0 = Not at all
+5 = Greatly
+
+Sensory dimensions (to what extent do you experience this concept by each of the following senses?)
+
+- Auditory: By hearing
+- Gustatory: By tasting
+- Haptic: By feeling through touch
+- Interoceptive: By sensations inside your body
+- Olfactory: By smelling
+- Visual: By seeing
+
+Motor dimensions (to what extent do you experience this concept by performing an action with each of the following parts of the body?)
+
+- Foot_leg: Foot / leg
+- Hand_arm: Hand / arm
+- Head: Head excluding mouth
+- Mouth: Mouth / throat
+- Torso: Torso
+
+Provide a rating between 0 and 5 for each dimension, rounded to two decimal places.
+
+The output should be in the format "Dimension: Rating", with one dimension per line. Please do not output anything else.

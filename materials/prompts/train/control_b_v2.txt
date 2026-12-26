@@ -1,0 +1,23 @@
+Task: For the English word below, provide a value on each listed dimension.
+
+Word
+
+{word}
+
+Scale
+
+Values are on a 0–5 scale with two decimal places.
+0 = minimum on this scale for the listed dimension
+5 = maximum on this scale for the listed dimension
+
+Important
+
+- Output exactly one line per dimension in the form "Name: 0.00".
+- Do not write any other text.
+
+Dimensions (rescaled form/corpus estimates; not original units)
+
+- Zipf: higher subtitle frequency is higher (rescaled Zipf)
+- NLett: longer letter length is higher (rescaled)
+- PhonN: larger phonological neighborhood is higher (rescaled)
+- NMorph: more morphemes is higher (rescaled)

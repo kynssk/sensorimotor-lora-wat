@@ -1,0 +1,25 @@
+# Main LoRA run (provisional). Keys follow mlx_lm.lora CONFIG_DEFAULTS (mlx-lm 0.32.2).
+# Run with scripts/train_lora.py, which pins the model revision from configs/experiment.yaml.
+run_kind: main
+fine_tune_type: lora
+data: data/processed/lora/main
+adapter_path: adapters/main/r8_lr1e-5_it500
+seed: 20261130
+num_layers: 16
+batch_size: 4
+iters: 500                 # 2000 train examples / batch 4 = 500 batches -> each example used once
+learning_rate: 1.0e-5
+optimizer: adam
+lr_schedule: null
+grad_accumulation_steps: 1
+val_batches: -1            # full validation set (200 / 4 = 50 batches)
+steps_per_report: 10
+steps_per_eval: 100        # validation at it=1, 100, 200, ..., 500
+save_every: 100            # checkpoints 0000100_adapters.safetensors, ...
+max_seq_length: 512        # longest example is ~300 tokens
+mask_prompt: true
+grad_checkpoint: false
+lora_parameters:
+  rank: 8
+  dropout: 0.0
+  scale: 20.0

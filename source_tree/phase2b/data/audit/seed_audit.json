@@ -1,0 +1,288 @@
+{
+  "created_at_utc": "2026-12-15T03:57:37+00:00",
+  "seeds": {
+    "s2": {
+      "rng": {
+        "presentation_order": 20263221,
+        "lora_init": 20263222,
+        "shuffle_derangement": 20263223
+      },
+      "n_order": 2000,
+      "epochs_identical": true,
+      "uses_per_word": 3,
+      "same_order_all_conditions": {
+        "sm_full": true,
+        "shuffled_full": true,
+        "sm_reduced": true,
+        "shuffled_reduced": true,
+        "control_a": true,
+        "control_b": true
+      },
+      "shuffle": {
+        "seed": 20263223,
+        "block_size": 400,
+        "no_fixed_points": true,
+        "source_word_differs": true,
+        "source_within_same_block": true,
+        "n_words_assigned_numerically_identical_vector_11d": 0,
+        "n_words_assigned_identical_vector_4d": 0,
+        "reduced_is_column_subset_of_full": true,
+        "all_checkpoints_multiset_equal": true,
+        "mid_block_150_multiset_equal_11d": false
+      },
+      "valid_jsonl_matches_phase2a_s1": true,
+      "batch_padded_width_max": {
+        "sm_full": 481,
+        "shuffled_full": 481,
+        "sm_reduced": 257,
+        "shuffled_reduced": 257,
+        "control_a": 225,
+        "control_b": 225
+      },
+      "token_spotcheck": [
+        {
+          "position": 0,
+          "word": "BOBSLEIGH",
+          "estimated_total": 239,
+          "actual_total": 239,
+          "actual_answer": 35,
+          "match": true
+        },
+        {
+          "position": 999,
+          "word": "PHASE",
+          "estimated_total": 237,
+          "actual_total": 237,
+          "actual_answer": 35,
+          "match": true
+        },
+        {
+          "position": 1999,
+          "word": "VIEWPOINT",
+          "estimated_total": 237,
+          "actual_total": 237,
+          "actual_answer": 35,
+          "match": true
+        }
+      ],
+      "recall_positions_match_s1": true,
+      "distinct_from_s1_order": true
+    },
+    "s3": {
+      "rng": {
+        "presentation_order": 20264221,
+        "lora_init": 20264222,
+        "shuffle_derangement": 20264223
+      },
+      "n_order": 2000,
+      "epochs_identical": true,
+      "uses_per_word": 3,
+      "same_order_all_conditions": {
+        "sm_full": true,
+        "shuffled_full": true,
+        "sm_reduced": true,
+        "shuffled_reduced": true,
+        "control_a": true,
+        "control_b": true
+      },
+      "shuffle": {
+        "seed": 20264223,
+        "block_size": 400,
+        "no_fixed_points": true,
+        "source_word_differs": true,
+        "source_within_same_block": true,
+        "n_words_assigned_numerically_identical_vector_11d": 0,
+        "n_words_assigned_identical_vector_4d": 0,
+        "reduced_is_column_subset_of_full": true,
+        "all_checkpoints_multiset_equal": true,
+        "mid_block_150_multiset_equal_11d": false
+      },
+      "valid_jsonl_matches_phase2a_s1": true,
+      "batch_padded_width_max": {
+        "sm_full": 481,
+        "shuffled_full": 481,
+        "sm_reduced": 257,
+        "shuffled_reduced": 257,
+        "control_a": 225,
+        "control_b": 225
+      },
+      "token_spotcheck": [
+        {
+          "position": 0,
+          "word": "STRIPPER",
+          "estimated_total": 238,
+          "actual_total": 238,
+          "actual_answer": 35,
+          "match": true
+        },
+        {
+          "position": 999,
+          "word": "SUMMATION",
+          "estimated_total": 238,
+          "actual_total": 238,
+          "actual_answer": 35,
+          "match": true
+        },
+        {
+          "position": 1999,
+          "word": "SKI",
+          "estimated_total": 236,
+          "actual_total": 236,
+          "actual_answer": 35,
+          "match": true
+        }
+      ],
+      "recall_positions_match_s1": true,
+      "distinct_from_s1_order": true
+    },
+    "s4": {
+      "rng": {
+        "presentation_order": 20265221,
+        "lora_init": 20265222,
+        "shuffle_derangement": 20265223
+      },
+      "n_order": 2000,
+      "epochs_identical": true,
+      "uses_per_word": 3,
+      "same_order_all_conditions": {
+        "sm_full": true,
+        "shuffled_full": true,
+        "sm_reduced": true,
+        "shuffled_reduced": true,
+        "control_a": true,
+        "control_b": true
+      },
+      "shuffle": {
+        "seed": 20265223,
+        "block_size": 400,
+        "no_fixed_points": true,
+        "source_word_differs": true,
+        "source_within_same_block": true,
+        "n_words_assigned_numerically_identical_vector_11d": 0,
+        "n_words_assigned_identical_vector_4d": 0,
+        "reduced_is_column_subset_of_full": true,
+        "all_checkpoints_multiset_equal": true,
+        "mid_block_150_multiset_equal_11d": false
+      },
+      "valid_jsonl_matches_phase2a_s1": true,
+      "batch_padded_width_max": {
+        "sm_full": 481,
+        "shuffled_full": 481,
+        "sm_reduced": 257,
+        "shuffled_reduced": 257,
+        "control_a": 225,
+        "control_b": 225
+      },
+      "token_spotcheck": [
+        {
+          "position": 0,
+          "word": "INEVITABLE",
+          "estimated_total": 238,
+          "actual_total": 238,
+          "actual_answer": 35,
+          "match": true
+        },
+        {
+          "position": 999,
+          "word": "PANTIES",
+          "estimated_total": 238,
+          "actual_total": 238,
+          "actual_answer": 35,
+          "match": true
+        },
+        {
+          "position": 1999,
+          "word": "SERUM",
+          "estimated_total": 237,
+          "actual_total": 237,
+          "actual_answer": 35,
+          "match": true
+        }
+      ],
+      "recall_positions_match_s1": true,
+      "distinct_from_s1_order": true
+    },
+    "s5": {
+      "rng": {
+        "presentation_order": 20266221,
+        "lora_init": 20266222,
+        "shuffle_derangement": 20266223
+      },
+      "n_order": 2000,
+      "epochs_identical": true,
+      "uses_per_word": 3,
+      "same_order_all_conditions": {
+        "sm_full": true,
+        "shuffled_full": true,
+        "sm_reduced": true,
+        "shuffled_reduced": true,
+        "control_a": true,
+        "control_b": true
+      },
+      "shuffle": {
+        "seed": 20266223,
+        "block_size": 400,
+        "no_fixed_points": true,
+        "source_word_differs": true,
+        "source_within_same_block": true,
+        "n_words_assigned_numerically_identical_vector_11d": 0,
+        "n_words_assigned_identical_vector_4d": 0,
+        "reduced_is_column_subset_of_full": true,
+        "all_checkpoints_multiset_equal": true,
+        "mid_block_150_multiset_equal_11d": false
+      },
+      "valid_jsonl_matches_phase2a_s1": true,
+      "batch_padded_width_max": {
+        "sm_full": 481,
+        "shuffled_full": 481,
+        "sm_reduced": 257,
+        "shuffled_reduced": 257,
+        "control_a": 225,
+        "control_b": 225
+      },
+      "token_spotcheck": [
+        {
+          "position": 0,
+          "word": "MUSCULATURE",
+          "estimated_total": 238,
+          "actual_total": 238,
+          "actual_answer": 35,
+          "match": true
+        },
+        {
+          "position": 999,
+          "word": "PRIMAL",
+          "estimated_total": 237,
+          "actual_total": 237,
+          "actual_answer": 35,
+          "match": true
+        },
+        {
+          "position": 1999,
+          "word": "NEURON",
+          "estimated_total": 238,
+          "actual_total": 238,
+          "actual_answer": 35,
+          "match": true
+        }
+      ],
+      "recall_positions_match_s1": true,
+      "distinct_from_s1_order": true
+    }
+  },
+  "prompts_sha256": {
+    "sm_full": "c02e98a3997ffb7f1681d24d33bafa1d764b552199d1004f5b4c8e05a6af0cee",
+    "shuffled_full": "c02e98a3997ffb7f1681d24d33bafa1d764b552199d1004f5b4c8e05a6af0cee",
+    "sm_reduced": "45beb1609d1030f1f05bccd47b55da48cd10ca2e3e7ffeb904c106a5fec15edb",
+    "shuffled_reduced": "45beb1609d1030f1f05bccd47b55da48cd10ca2e3e7ffeb904c106a5fec15edb",
+    "control_a": "3504ee4c2611257b4381716ca0d5b2894c76b6b425c1c603f16055888dd19532",
+    "control_b": "8e346fd0a8fc2e1ea8d4d2ab4d8410798cf81f1f031678390ce71680d1316659"
+  },
+  "wat_prompt_repo_equals_phase2a_copy": true,
+  "old_prompt_sha256": "63fd86b236e908e129fe1b1c5cafc0c73da84d00f4638a584064e56dc9cedc5e",
+  "wat_plan_sha256": "ee35e50ff9bfbb5e2e8621309645f8957376124ac0ed1fbf1fbd7b0284b54a86",
+  "if_items_sha256": "2277abb8d75e87c68441d6cfd743b44ee18f9f355dd2d7db5e6629357b512343",
+  "scaling_identical_to_phase2a": true,
+  "splits_identical_to_phase2a": true,
+  "derived_values_no_collision": true
+}

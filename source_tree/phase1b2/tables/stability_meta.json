@@ -1,0 +1,6 @@
+{
+  "n_boot": 20,
+  "sample_frac": 0.8,
+  "top1_mean_cv_r2_mean": 0.36532330394723445,
+  "top1_mean_cv_r2_sd": 0.0048789766793545
+}

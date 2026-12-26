@@ -1,0 +1,15 @@
+{
+  "iterations_logged": 1500,
+  "iterations_expected": 1500,
+  "iterations_contiguous": true,
+  "batch_words_match_schedule": true,
+  "uses_per_example_min_max": [
+    3,
+    3
+  ],
+  "expected_uses_per_example": 3.0,
+  "examples_never_used": 0,
+  "max_padded_width": 225,
+  "any_truncation": false,
+  "loss_targets_total": 252000
+}

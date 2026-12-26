@@ -1,0 +1,82 @@
+{
+  "finished_at_utc": "2026-12-18T02:02:02+00:00",
+  "total_seconds_this_session": 2160.5773218329996,
+  "train_step_seconds": 3329.463594928151,
+  "wall_seconds_since_start_incl_interruptions": 131960.0,
+  "val_seconds_total": 592.1766953330953,
+  "mean_iterations_per_second": 0.4572837242180789,
+  "mean_tokens_per_second": 71.3362609780203,
+  "peak_memory_gb": 7.661939858,
+  "val_losses": {
+    "0": 3.924828052520752,
+    "100": 0.2904898524284363,
+    "200": 0.26965072751045227,
+    "300": 0.26168161630630493,
+    "400": 0.2564948797225952,
+    "500": 0.24931453168392181,
+    "750": 0.24530354142189026,
+    "1000": 0.24183465540409088,
+    "1250": 0.24785876274108887,
+    "1500": 0.24117155373096466
+  },
+  "final_train_loss": 0.21365820169448851,
+  "all_losses_finite": true,
+  "resumed": [
+    {
+      "from_iteration": 650,
+      "utc": "2026-12-18T01:26:04+00:00"
+    }
+  ],
+  "checkpoints": {
+    "100": {
+      "file": "0000100_adapters.safetensors",
+      "sha256": "28c4c014b6022573a450be36ffc250c944efc6f03d060476d9ec88ab6bab13a0",
+      "bytes": 28076958
+    },
+    "200": {
+      "file": "0000200_adapters.safetensors",
+      "sha256": "6c2a2956cc40539a861e3def0fdeac3400d6d9a70efdd83b73ba352fed094c0b",
+      "bytes": 28076958
+    },
+    "300": {
+      "file": "0000300_adapters.safetensors",
+      "sha256": "e0d215be266e38a04edbc723e8019a8545a63511fca3a3d2ada78d3099eab4b6",
+      "bytes": 28076958
+    },
+    "400": {
+      "file": "0000400_adapters.safetensors",
+      "sha256": "26b5034331980956dc6fe566edb9caadc8f61e5023dda5d0060d7102d49de56a",
+      "bytes": 28076958
+    },
+    "500": {
+      "file": "0000500_adapters.safetensors",
+      "sha256": "3b113bc9dcba1d1708277cdf7c75b813aa45c49fa06249b6a6fb05b99832714d",
+      "bytes": 28076958
+    },
+    "1000": {
+      "file": "0001000_adapters.safetensors",
+      "sha256": "d74cee192757d20de354ee55c13bafacba0783fe696fa6db9f57719ea5b575a8",
+      "bytes": 28076958
+    },
+    "1500": {
+      "file": "0001500_adapters.safetensors",
+      "sha256": "eb73fedb07cd51088c95286e159d22a3ad502755ccd5f984b937bff760c42b69",
+      "bytes": 28076958
+    }
+  },
+  "batch_audit": {
+    "iterations_logged": 1500,
+    "iterations_expected": 1500,
+    "iterations_contiguous": true,
+    "batch_words_match_schedule": true,
+    "uses_per_example_min_max": [
+      3,
+      3
+    ],
+    "expected_uses_per_example": 3.0,
+    "examples_never_used": 0,
+    "max_padded_width": 225,
+    "any_truncation": false,
+    "loss_targets_total": 234000
+  }
+}

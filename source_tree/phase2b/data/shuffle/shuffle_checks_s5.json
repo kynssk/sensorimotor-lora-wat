@@ -1,0 +1,12 @@
+{
+  "seed": 20266223,
+  "block_size": 400,
+  "no_fixed_points": true,
+  "source_word_differs": true,
+  "source_within_same_block": true,
+  "n_words_assigned_numerically_identical_vector_11d": 0,
+  "n_words_assigned_identical_vector_4d": 0,
+  "reduced_is_column_subset_of_full": true,
+  "all_checkpoints_multiset_equal": true,
+  "mid_block_150_multiset_equal_11d": false
+}
