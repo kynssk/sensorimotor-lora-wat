@@ -8,4 +8,4 @@ This package does not place every file under one licence. See `LICENSE_MAP.md`.
 - Model generation outputs: included in the complete Zenodo package, with no blanket licence asserted. See `MODEL_OUTPUTS_NOTICE.md`.
 - Third-party source files and word-level control values: not included.
 
-Zenodo DOI: 10.5281/zenodo.25646720. GitHub repository: https://github.com/kynssk/sensorimotor-lora-wat. Release date: 2026-12-26.
+Zenodo DOI: 10.5281/zenodo.25646720. GitHub repository: https://github.com/kynssk/sensorimotor-lora-wat. Release date: 2026-12-27.

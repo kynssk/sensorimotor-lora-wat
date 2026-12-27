@@ -35,6 +35,6 @@ Prepared from `public_release_candidate` without changing that candidate.
 
 ## Version 1.0.0 release metadata
 
-- Release date set to 2026-12-26
+- Release date set to 2026-12-26 in the pre-publication package; the public release date is 2026-12-27
 - Funding recorded: JSPS KAKENHI Grant Numbers JP26H01243 and JP26K22236
 - README, citation, licence notices, and reproducibility notes use the release DOI, repository URL, and date

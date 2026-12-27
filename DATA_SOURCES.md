@@ -1,6 +1,6 @@
 # Data and model sources
 
-Package: version 1.0.0, release date 2026-12-26.  
+Package: version 1.0.0, release date 2026-12-27.  
 DOI: https://doi.org/10.5281/zenodo.25646720  
 Repository: https://github.com/kynssk/sensorimotor-lora-wat
 

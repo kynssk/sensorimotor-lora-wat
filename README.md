@@ -1,6 +1,6 @@
 # Does Learning Sensorimotor-Related Information Alter Spatial–Emotion Mappings in a Large Language Model?
 
-Version 1.0.0 GitHub package. Release date: 2026-12-26.
+Version 1.0.0 GitHub package. Release date: 2026-12-27.
 
 Author: Kyoshiro Sasaki  
 Affiliation: Faculty of Informatics, Kansai University, Japan
@@ -57,4 +57,4 @@ These are not the same. See `REPRODUCIBILITY.md`.
 
 See `CITATION.cff`.
 
-Sasaki, Kyoshiro. Does Learning Sensorimotor-Related Information Alter Spatial–Emotion Mappings in a Large Language Model? Faculty of Informatics, Kansai University, Japan. Version 1.0.0. 2026-12-26. https://doi.org/10.5281/zenodo.25646720. https://github.com/kynssk/sensorimotor-lora-wat.
+Sasaki, Kyoshiro. Does Learning Sensorimotor-Related Information Alter Spatial–Emotion Mappings in a Large Language Model? Faculty of Informatics, Kansai University, Japan. Version 1.0.0. 2026-12-27. https://doi.org/10.5281/zenodo.25646720. https://github.com/kynssk/sensorimotor-lora-wat.

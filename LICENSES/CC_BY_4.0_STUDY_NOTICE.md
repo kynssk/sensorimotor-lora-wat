@@ -8,7 +8,7 @@ Copyright holder for those study-authored materials and results: Kyoshiro Sasaki
 
 Suggested attribution:
 
-> Sasaki, Kyoshiro. Does Learning Sensorimotor-Related Information Alter Spatial–Emotion Mappings in a Large Language Model? Faculty of Informatics, Kansai University, Japan. Version 1.0.0. 2026-12-26. https://doi.org/10.5281/zenodo.25646720. https://github.com/kynssk/sensorimotor-lora-wat. Licensed under CC BY 4.0.
+> Sasaki, Kyoshiro. Does Learning Sensorimotor-Related Information Alter Spatial–Emotion Mappings in a Large Language Model? Faculty of Informatics, Kansai University, Japan. Version 1.0.0. 2026-12-27. https://doi.org/10.5281/zenodo.25646720. https://github.com/kynssk/sensorimotor-lora-wat. Licensed under CC BY 4.0.
 
 This notice does not apply to:
 

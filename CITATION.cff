@@ -6,7 +6,7 @@ authors:
     given-names: "Kyoshiro"
     affiliation: "Faculty of Informatics, Kansai University, Japan"
 version: "1.0.0"
-date-released: "2026-12-26"
+date-released: "2026-12-27"
 doi: "10.5281/zenodo.25646720"
 url: "https://github.com/kynssk/sensorimotor-lora-wat"
 repository-code: "https://github.com/kynssk/sensorimotor-lora-wat"

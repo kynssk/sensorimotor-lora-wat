@@ -1,6 +1,6 @@
 # Reproducibility
 
-This version 1.0.0 package, released 2026-12-26, separates four claims. They are not interchangeable.
+This version 1.0.0 package, released 2026-12-27, separates four claims. They are not interchangeable.
 
 The GitHub package contains the code and documentation. Saved-output analysis and figures require the complete package archived at https://doi.org/10.5281/zenodo.25646720.
 
